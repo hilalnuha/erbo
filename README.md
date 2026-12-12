@@ -50,3 +50,23 @@ Use ERBO on your own problem:
 from erbo import erbo
 best_x, best_f, history = erbo(fitness, project, shape, pop=30, iters=50)
 ```
+
+## Citation
+
+If you use this code, please cite the following paper.
+
+**IEEE**
+
+> A. Akram, A. Z. R.F., G. N. Istiqomah, N. Ramadhani, Z. S. J. Ahmad, H. H. Nuha, A. T. Abdalla, A. G. P., A. Shafiradyah, H. R. P. Sailellah, and S. D. Ristianto, "Elevator Rush Behavior Optimization (ERBO) for Weighted Sum Rate Maximization in NOMA Systems," *LOGIC: Jurnal Penelitian Informatika*, 2026, manuscript submitted for publication.
+
+**BibTeX**
+
+```bibtex
+@article{akram2026erbo,
+  title   = {Elevator Rush Behavior Optimization ({ERBO}) for Weighted Sum Rate Maximization in {NOMA} Systems},
+  author  = {Akram, Annisah and R.F., Azalia Zuhria and Istiqomah, Gita Nurul and Ramadhani, Nayla and Ahmad, Zahwa Salsabila Jhovita and Nuha, Hilal H. and Abdalla, Abdi T. and P., Aji Gautama and Shafiradyah, Andi and Sailellah, Hassan Rizky Putra and Ristianto, Suma Danu},
+  journal = {LOGIC: Jurnal Penelitian Informatika},
+  year    = {2026},
+  note    = {Manuscript submitted for publication}
+}
+```
